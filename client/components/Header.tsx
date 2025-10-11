@@ -1,6 +1,6 @@
 export function Header() {
   return (
-    <header className="h-[88px] bg-rusty-sidebar border-b border-rusty-border flex items-center justify-between px-4 lg:px-8">
+    <header className="h-[88px] bg-rusty-sidebar border-b border-rusty-border flex items-center justify-between px-4 lg:px-8 flex-shrink-0">
       {/* Logo - Visible on mobile */}
       <div className="flex items-center gap-4">
         <a href="/" className="lg:hidden flex items-center">
@@ -16,11 +16,11 @@ export function Header() {
         </a>
 
         {/* Desktop Logo */}
-        <a href="/" className="hidden lg:flex items-center gap-2">
-          <img 
-            src="https://api.builder.io/api/v1/image/assets/TEMP/256995fb33315af310ce046ad8248ab4d8b0024f?width=320" 
-            alt="RustyLoot" 
-            className="h-10"
+        <a href="/" className="hidden lg:flex items-center">
+          <img
+            src="https://api.builder.io/api/v1/image/assets/TEMP/256995fb33315af310ce046ad8248ab4d8b0024f?width=320"
+            alt="RustyLoot"
+            className="h-10 w-auto"
           />
         </a>
       </div>

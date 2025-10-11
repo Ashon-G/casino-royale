@@ -39,9 +39,9 @@ function NavItem({ icon, label, badge, balance, active }: NavItemProps) {
 
 export function Sidebar() {
   return (
-    <aside className="hidden lg:flex flex-col w-[87px] bg-rusty-sidebar border-r border-rusty-border">
+    <aside className="hidden lg:flex flex-col w-[87px] bg-rusty-sidebar border-r border-rusty-border flex-shrink-0">
       {/* Logo */}
-      <div className="h-[88px] flex items-center justify-center bg-rusty-gold/10">
+      <div className="h-[88px] flex items-center justify-center bg-rusty-gold/10 border-b border-rusty-border">
         <a href="/" className="w-12 h-12 flex items-center justify-center rounded-full border border-rusty-gold p-1">
           <svg className="w-10 h-10" viewBox="0 0 37 42" fill="none">
             <g clipPath="url(#clip0)">

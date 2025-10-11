@@ -79,7 +79,7 @@ export default function Index() {
             </div>
 
             {/* Cases Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-3 max-w-[1040px] mx-auto">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-3 max-w-[1040px] mx-auto px-4 lg:px-0">
               {/* Free Daily Case */}
               <CaseCard
                 title="Free Daily Case"
@@ -154,9 +154,9 @@ interface CaseCardProps {
 
 function CaseCard({ title, image, badge, deposit, bgImage }: CaseCardProps) {
   return (
-    <a 
+    <a
       href="#"
-      className="relative bg-cover bg-center rounded-lg p-5 flex flex-col items-center gap-7 transition-transform hover:scale-105"
+      className="relative bg-cover bg-center rounded-lg p-5 flex flex-col items-center gap-7 transition-all hover:scale-105 hover:shadow-xl min-h-[256px]"
       style={{ backgroundImage: `url('${bgImage}')` }}
     >
       <h3 className="text-white text-center text-base font-bold">{title}</h3>

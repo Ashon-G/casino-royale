@@ -10,12 +10,12 @@ interface LayoutProps {
 
 export function Layout({ children }: LayoutProps) {
   return (
-    <div className="flex h-screen overflow-hidden bg-rusty-bg">
+    <div className="flex h-screen overflow-hidden bg-rusty-bg relative">
       {/* Left Sidebar */}
       <Sidebar />
 
       {/* Main Content Area */}
-      <div className="flex flex-col flex-1 min-w-0">
+      <div className="flex flex-col flex-1 min-w-0 overflow-hidden">
         <TopBanner />
         <Header />
         <main className="flex-1 overflow-y-auto">

@@ -12,7 +12,7 @@ export function Chat() {
   ];
 
   return (
-    <aside className="w-80 bg-rusty-sidebar border-l border-rusty-border flex flex-col h-screen">
+    <aside className="w-80 bg-rusty-sidebar border-l border-rusty-border flex flex-col h-screen flex-shrink-0">
       {/* Header */}
       <div className="h-[88px] flex items-center justify-between px-6 border-b border-rusty-border">
         <h2 className="text-white text-xl font-oswald font-semibold uppercase">live chat</h2>
@@ -23,7 +23,7 @@ export function Chat() {
       </div>
 
       {/* Messages */}
-      <div className="flex-1 overflow-y-auto px-6 py-4 space-y-4">
+      <div className="flex-1 overflow-y-auto px-6 py-4 space-y-4 scrollbar-thin scrollbar-thumb-rusty-border scrollbar-track-transparent">
         {messages.map((msg, i) => (
           <div key={i} className="flex gap-3">
             <div className={`w-8 h-8 rounded-full p-0.5 flex-shrink-0 ${
