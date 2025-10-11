@@ -57,6 +57,22 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // RustyLoot design colors
+        'rusty-gold': '#FFC701',
+        'rusty-dark': '#131620',
+        'rusty-darker': '#0F121B',
+        'rusty-bg': '#181A27',
+        'rusty-sidebar': '#131620',
+        'rusty-border': 'rgba(86, 95, 115, 0.20)',
+        'rusty-text-muted': '#666E97',
+        'rusty-text-secondary': '#475A76',
+        'rusty-text-tertiary': '#8C98A9',
+        'rusty-chat-bg': '#161B2A',
+        'rusty-nav-bg': '#161B28',
+      },
+      fontFamily: {
+        oswald: ['Oswald', 'sans-serif'],
+        segoe: ['"Segoe UI"', 'sans-serif'],
       },
       borderRadius: {
         lg: "var(--radius)",
